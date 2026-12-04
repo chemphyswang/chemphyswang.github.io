@@ -3499,6 +3499,13 @@ img.mfp-img {
   scroll-margin-top: 140px;
 }
 
+/* Desktop only: one font-size step smaller for year headers (mobile unchanged) */
+@media (min-width: 769px) {
+  .pub-year {
+    font-size: 0.98em;
+  }
+}
+
 .pub-year:first-of-type {
   margin-top: 0.6em;
 }
@@ -3978,6 +3985,12 @@ a.cover-badge:hover,
 
 .hobby-quote .quote-text {
   color: #990000;
+}
+
+@media (min-width: 769px) {
+  .hobby-quote {
+    font-size: 0.86em;
+  }
 }
 
 .hobby-quote::before {
@@ -5674,10 +5687,20 @@ html[data-lang="zh"] li.lang-zh {
   font-weight: 700;
 }
 
-/* Section headings (Research Overview etc.): 10% smaller */
+/* Section headings (Research Overview etc.): 10% smaller (all screens,
+   as before) … */
 .article-wrap h2 {
   font-size: 27.9px;
   font-size: 1.53rem;
+}
+
+/* …and one more step smaller on desktop only (min-width matches the
+   site's 768px mobile breakpoint, so phones keep the sizes above) */
+@media (min-width: 769px) {
+  .article-wrap h2 {
+    font-size: 21.8px;
+    font-size: 1.28rem;
+  }
 }
 
 /* Lightbox above the sticky glass header (header z-index: 1000) so neither

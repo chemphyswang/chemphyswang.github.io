@@ -13,6 +13,15 @@
 .pub-venue{line-height:1.5}
 .pub-note{font-size:0.85em;font-weight:600;color:#555;margin-top:2px}
 [data-theme="dark"] .pub-note{color:#c8c8d0}
+/* One font-size step smaller on desktop only (mobile layout breakpoint is 768px) */
+@media (min-width:769px){
+  .pub-num{font-size:0.91em}
+  .pub-num--preprint{font-size:0.64em}
+  .pub-title{font-size:0.86em}
+  .pub-authors{font-size:0.78em}
+  .pub-venue{font-size:0.86em}
+  .pub-note{font-size:0.74em}
+}
 @media (max-width:480px){.pub-num{flex:0 0 26px;font-size:0.95em}}
 </style>
 
