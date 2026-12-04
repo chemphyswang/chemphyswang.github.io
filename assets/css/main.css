@@ -3502,7 +3502,7 @@ img.mfp-img {
 /* Desktop only: one font-size step smaller for year headers (mobile unchanged) */
 @media (min-width: 769px) {
   .pub-year {
-    font-size: 0.98em;
+    font-size: 1.01em;
   }
 }
 
