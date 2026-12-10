@@ -57,16 +57,12 @@ Tao Wang is currently an associate professor in the School of Materials Science 
 - Xinrui Li
 - Hua Jiang
 - Jing Chen
-- Aoyuan Cheng
-- Hongping Liu
 {: .lang-en}
 
 - 于世凯
 - 李昕睿
 - 蒋华
 - 陈婧
-- 程奥远
-- 刘洪平
 {: .lang-zh}
 
 ## Teaching
